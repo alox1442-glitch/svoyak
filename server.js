@@ -1,6 +1,6 @@
 const http=require('http'),fs=require('fs'),path=require('path'),crypto=require('crypto');
 const rooms=new Map(), html=fs.readFileSync(path.join(__dirname,'index.html')), gzip=require('zlib').gzipSync(html);
-const QUESTION_COUNT=39;const audioQuestions=new Set([30,31,32,33,34,35,36,37,38]);
+const QUESTION_COUNT=79;const audioQuestions=new Set([30,31,32,33,34,35,36,37,38]);
 const resetMedia=()=>({seq:0,playing:false,pos:0,at:0});
 function elapsed(m,now){return Math.min(10,Math.max(0,m.pos+(m.playing?(now-m.at)/1000:0)))}
 function state(){return {screen:-1,answer:false,used:[],media:resetMedia()}}
